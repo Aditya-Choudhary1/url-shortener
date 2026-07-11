@@ -1,0 +1,52 @@
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# Eclipse (in case you switch later)
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+
+# VS Code
+.vscode/
+
+# Spring Boot
+*.log
+HELP.md
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Application secrets/config (never commit real credentials)
+application-local.properties
+application-secrets.properties
+*.env
+
+# Compiled class files
+*.class
+
+# Package files
+*.jar
+*.war
+!.mvn/wrapper/maven-wrapper.jar
+
+# Build output
+build/
+
+# Application properties
+src/main/resources/application.properties
